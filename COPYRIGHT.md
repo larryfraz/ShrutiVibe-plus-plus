@@ -1,6 +1,6 @@
 # Copyright and Rights Notice
 
-Copyright (c) 2026 Larry Frazier. All Rights Reserved.
+Copyright (c) 2026 Lawrence A. Frazier. All Rights Reserved.
 
 ShrutiVibe++ is an AI-assisted derivative work. No permission is granted to
 copy, modify, distribute, sublicense, sell, or otherwise use this work except
