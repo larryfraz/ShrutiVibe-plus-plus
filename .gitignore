@@ -1,0 +1,8 @@
+/build/
+/cmake-build-*/
+/.codex/
+/.agents/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
