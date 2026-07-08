@@ -2,6 +2,10 @@
 
 JUCE/C++ VST3 synth for experimenting with Indian 22-shruti tuning, raga gestures, drone, and related microtonal systems.
 
+**Copyright (c) 2026 Larry Frazier. All Rights Reserved.**
+
+ShrutiVibe++ is an AI-assisted derivative work. See [COPYRIGHT.md](COPYRIGHT.md) for the full rights notice.
+
 ## What is implemented
 
 - MIDI-driven JUCE synth plugin
